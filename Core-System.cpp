@@ -1,24 +1,88 @@
 #include <iostream>
 #include <cstdlib>
+#include <windows.h>
 using namespace std;
 
 class Core {
 public:
-    void InitSystem(bool bol) {
-        if (bol == true) {
-            cout << "Initial System Successfully Activated";
-            while (true) {
-                cout << "Init__";
-                cout << "Activating R.L Agency Computers";
-                cout << "Central COPO Activating";
-                cout << "Please, DO NOT Finish The Process on COPO Uploading";
-                cout << "System let Finish";
-                cout << "init__System =.--.=\n non, COPO Activating,\n Initializing Automatic COPO System";
-                cout << "InitSystem Finish";
-;           }
+    void InitSystem(bool var1) {
+        if (var1 == true) {
+            cout << "\n\n" << "Initial System Activating";
+            if (true) {
+                cout << "Init__\n";
+                Sleep(500);
+                cout << "Activating R.L Agency Computers\n";
+                Sleep(250);
+                cout << "Central COPO Activating\n";
+                Sleep(500);
+                cout << "Please, DO NOT Finish The Process on COPO Uploading\n";
+                Sleep(250);
+                cout << "System let Finish\n";
+                Sleep(500);
+                cout << "init__System =.--.=\n non, COPO Activating,\n Initializing Automatic COPO System\n";
+                Sleep(500);
+                cout << "InitSystem Finish\n";
+                Sleep(250);
+                cout << "Init__\n";
+                Sleep(500);
+                cout << "Activating R.L Agency Computers\n";
+                Sleep(100);
+                cout << "Central COPO Activating\n";
+                Sleep(500);
+                cout << "Please, DO NOT Finish The Process on COPO Uploading\n";
+                Sleep(700);
+                cout << "System let Finish\n";
+                Sleep(500);
+                cout << "init__System =.--.=\n non, COPO Activating,\n Initializing Automatic COPO System\n";
+                Sleep(430);
+                cout << "InitSystem Finish\n";
+                Sleep(500);
+                cout << "Init__\n";
+                Sleep(210);
+                cout << "Activating R.L Agency Computers\n";
+                Sleep(440);
+                cout << "Central COPO Activating\n";
+                Sleep(250);
+                cout << "Please, DO NOT Finish The Process on COPO Uploading\n";
+                Sleep(500);
+                cout << "System let Finish\n";
+                Sleep(700);
+                cout << "init__System =.--.=\n non, COPO Activating,\n Initializing Automatic COPO System\n";
+                Sleep(100);
+                cout << "InitSystem Finish\n";
+                Sleep(50);
+            }
         }
-        else if (bol == false) {
-            exit(EXIT_SUCCESS);
+        else if (var1 == false) {
+            cout << "Please, active that system, to Core successfully activate!\n\n";
+        }
+    }
+    void iaSystem(bool var2) {
+        if (var2 == true) {
+            for (double I = 0.00000; I < 10; I += 0.09375) {
+                Sleep(10);
+                cout << I << endl;
+            }
+        }
+        else if (var2 == false) {
+            cout << "Please, active that iaSystem, to Core successfully activate!\n\n";
+        }
+    }
+    void SecuritySystem(bool var3) {
+        if (var3 == true) {
+            cout << "\n\n" << "loading..." << "\n";
+            Sleep(8000);
+            cout << "CAMsecutiry1 Successfully Activate" << "\n";
+            Sleep(500);
+            cout << "CAMsecutiry2 Successfully Activate" << "\n";
+            Sleep(500);
+            cout << "CAMsecutiry3 Successfully Activate" << "\n\n";
+            Sleep(750);
+            cout << "loading..." << "\n";
+            Sleep(7013);
+            cout << "Antivirus System Activating..." << "\n";
+            Sleep(5050);
+            cout << "Security System Activate" << "\n\n";
         }
     }
 };
@@ -26,7 +90,19 @@ public:
 
 int main()
 {
+    string senha;
+    cout << "You must be an R.L. Agency employee to access this file; \nplease enter the password and verify your \naffiliation with the company.\n";
+    cin >> senha;
 
-    
+    if (senha == "RLcore@func") {
+        Core n;
+        n.InitSystem(true);
+        n.iaSystem(true);
+        n.SecuritySystem(true);
+    }
+    else {
+        exit(EXIT_SUCCESS);
+    }
+    system("pause");
     return 0;
 }
