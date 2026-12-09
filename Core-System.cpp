@@ -1,4 +1,5 @@
 #include <iostream>
+#include <cstdlib>
 using namespace std;
 
 class Core {
@@ -14,7 +15,10 @@ public:
                 cout << "System let Finish";
                 cout << "init__System =.--.=\n non, COPO Activating,\n Initializing Automatic COPO System";
                 cout << "InitSystem Finish";
-;            }
+;           }
+        }
+        else if (bol == false) {
+            exit(EXIT_SUCCESS);
         }
     }
 };
