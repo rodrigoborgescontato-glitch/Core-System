@@ -101,6 +101,9 @@ public:
             Sleep(5050);
             cout << "Security System Activate" << "\n\n";
         }
+        else if (var3 == false) {
+            cout << "Please, active that SecuritySystem, to Core successfully activate!\n\n";
+        }
     }
 };
 
@@ -111,12 +114,29 @@ int main()
     cout << "You must be an R.L. Agency employee to access this file; \nplease enter the password and verify your \naffiliation with the company.\n";
     cin >> senha;
 
+    Core n;
+
     if (senha == "RLcore@func") {
-        Core n;
         n.InitSystem(true);
         n.iaSystem(true);
         n.SecuritySystem(true);
     }
+    else if (senha == "systemDeactivate") {
+        n.InitSystem(false);
+        n.iaSystem(false);
+        n.SecuritySystem(false);
+        Sleep(3600);
+        cout << "\n" << "Loading...\n";
+        Sleep(3500);
+        cout << "System Deactivate COPO ; System32//C:\n";
+        Sleep(1.750);
+        cout << "System Deactivating...\n";
+        Sleep(7500);
+        cout << "System Successfully Deactivate\n";
+        Sleep(2500);
+        exit(EXIT_SUCCESS);
+    }
+
     else {
         exit(EXIT_SUCCESS);
     }
