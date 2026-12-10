@@ -63,6 +63,23 @@ public:
                 Sleep(10);
                 cout << I << endl;
             }
+            Sleep(750);
+            cout << "iaSystemCore Initalizing...\n";
+            Sleep(3500);
+            cout << "C:/System32/R.L-Agency;computer-50%$\n";
+            Sleep(720);
+            cout << "iaSystem Activating 1\n";
+            Sleep(500);
+            cout << "iaSystem Activating 2\n";
+            Sleep(500);
+            cout << "iaSystem Activating 3\n";
+            Sleep(500);
+            cout << "iaSystem Activating 4\n";
+            Sleep(500);
+            cout << "iaSystem Activating 5\n";
+            Sleep(500);
+            cout << "iaSystem Activating 6\n";
+            Sleep(500);
         }
         else if (var2 == false) {
             cout << "Please, active that iaSystem, to Core successfully activate!\n\n";
