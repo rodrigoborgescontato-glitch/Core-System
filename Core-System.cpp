@@ -116,7 +116,9 @@ int main()
 
     Core n;
 
-    if (senha == "RLcore@func") {
+    int sujeira = 1;
+
+    if (senha == "systemCore@func") {
         n.InitSystem(true);
         n.iaSystem(true);
         n.SecuritySystem(true);
@@ -136,10 +138,31 @@ int main()
         Sleep(2500);
         exit(EXIT_SUCCESS);
     }
+    else if (senha == "systemCoreClean") {
+        if (sujeira > 0) {
+            cout << "\nInitializing Clean System...\n";
+            Sleep(3000);
+            cout << "Clean System's Working\n";
+            Sleep(1000);
+            for (float i = 0.0000f; i < 20; i += 0.1847f) {
+                cout << "--> " << i << endl;
+                Sleep(50);
+            }
+            cout << "Core Clean Finishing...\n";
+            Sleep(2500);
+            cout << "Core Clean Finished\n\n";
+        }
+        else {
+            exit(EXIT_SUCCESS);
+        }
+    }
 
     else {
         exit(EXIT_SUCCESS);
     }
+
+    cout << "";
+
     system("pause");
     return 0;
 }
