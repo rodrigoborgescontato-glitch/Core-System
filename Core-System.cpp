@@ -118,7 +118,7 @@ int main()
 
     int sujeira = 1;
 
-    if (senha == "systemCore@func") {
+    if (senha == "systemCoreActivate") {
         Core.InitSystem(true);
         Core.iaSystem(true);
         Core.SecuritySystem(true);
@@ -191,7 +191,17 @@ int main()
         }
     }
     else if (senha == "systemCoreUpdate") {
-
+        cout << "Loading...\n";
+        Sleep(3500);
+        cout << "Updating System;\n";
+        Sleep(1750);
+        for (double i = 0.0000; i < 100; i += 2.7361) {
+            cout << "--> " << i << endl;
+            Sleep(300);
+        }
+        cout << "Update System Finishing...\n";
+        Sleep(3750);
+        cout << "Update System Finish\n";
     }
     else {
         exit(EXIT_SUCCESS);
