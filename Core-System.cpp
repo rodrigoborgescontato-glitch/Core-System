@@ -3,7 +3,7 @@
 #include <windows.h>
 using namespace std;
 
-class Core {
+class core {
 public:
     void InitSystem(bool var1) {
         if (var1 == true) {
@@ -114,19 +114,19 @@ int main()
     cout << "You must be an R.L. Agency employee to access this file; \nplease enter the password and verify your \naffiliation with the company.\n";
     cin >> senha;
 
-    Core n;
+    core Core;
 
     int sujeira = 1;
 
     if (senha == "systemCore@func") {
-        n.InitSystem(true);
-        n.iaSystem(true);
-        n.SecuritySystem(true);
+        Core.InitSystem(true);
+        Core.iaSystem(true);
+        Core.SecuritySystem(true);
     }
-    else if (senha == "systemDeactivate") {
-        n.InitSystem(false);
-        n.iaSystem(false);
-        n.SecuritySystem(false);
+    else if (senha == "systemCoreDeactivate") {
+        Core.InitSystem(false);
+        Core.iaSystem(false);
+        Core.SecuritySystem(false);
         Sleep(3600);
         cout << "\n" << "Loading...\n";
         Sleep(3500);
@@ -156,7 +156,43 @@ int main()
             exit(EXIT_SUCCESS);
         }
     }
+    else if (senha == "systemCoreView") {
+        string Wsystem = "";
+        cout << "Core Systems Operation;\n\n(1) - InitSystem;\n(2) - iaSystem;\n(3) - SecuritySystem;\n\n";
+        cout << "Which system will you choose?\n\n";
+        cin >> Wsystem;
 
+        if (Wsystem == "1" || Wsystem == "InitSystem" || Wsystem == "initsystem") {
+            cout << "\nLoading...\n";
+            Sleep(5000);
+            cout << "Uploading System...\n";
+            Sleep(2500);
+            cout << "InitSystem --/system32%50--&7\nGlobal Core Initial System\n";
+            Sleep(750);
+            cout << "InitSystem -->\n\nClean(C);\nActivated(C);\n\n";
+        }
+        else if (Wsystem == "2" || Wsystem == "iaSystem" || Wsystem == "iasystem") {
+            cout << "\nLoading...\n";
+            Sleep(5000);
+            cout << "Uploading System...\n";
+            Sleep(2500);
+            cout << "iaSystem --/system32%50--&53\nIA Core System Inteligency\n";
+            Sleep(750);
+            cout << "iaSystem -->\n\nActivated(C);\nClean(F);\nUpdated(C);\n\n";
+        }
+        else if (Wsystem == "3" || Wsystem == "SecuritySystem" || Wsystem == "securitysystem") {
+            cout << "\nLoading...\n";
+            Sleep(5000);
+            cout << "Uploading System...\n";
+            Sleep(2500);
+            cout << "SecuritySystem --/system32%50--&21\nSecurity Core System COPO\n";
+            Sleep(750);
+            cout << "SecuritySystem -->\n\nActivated(C);\nClean(C);\nUpdated(F);\n\n";
+        }
+    }
+    else if (senha == "systemCoreUpdate") {
+
+    }
     else {
         exit(EXIT_SUCCESS);
     }
